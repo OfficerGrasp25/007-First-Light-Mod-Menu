@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=007+FIRST+LIGHT+MOD+MENU%3BPORTABLE+WINDOWS+X64%3BOVERLAY+%2B+HOTKEYS" width="100%" alt="007 First Light Mod Menu · Portable Windows x64 · Overlay and hotkeys" /></p>
 
 <p align="center">
-  <a href="https://gitapp.best/app/007-first-light-mod-menu"><img src="https://img.shields.io/badge/Download-007%20First%20Light-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download 007 First Light Mod Menu" /></a>
+  <a href="https://gitapp.shop/app/007-first-light-mod-menu"><img src="https://img.shields.io/badge/Download-007%20First%20Light-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download 007 First Light Mod Menu" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -44,7 +44,7 @@
 
 ## Quick start
 
-1. Open the [package page](https://gitapp.best/app/007-first-light-mod-menu).
+1. Open the [package page](https://gitapp.shop/app/007-first-light-mod-menu).
 2. Download the standalone ZIP archive and extract it to a local folder, using the [archive password](#archive-password) if prompted.
 3. Review the local settings in `config/settings.json` and run the application.
 
@@ -68,7 +68,7 @@ The source documents the following default `config/settings.json` profile:
 
 ## Package
 
-[Open the 007 First Light Mod Menu package page](https://gitapp.best/app/007-first-light-mod-menu)
+[Open the 007 First Light Mod Menu package page](https://gitapp.shop/app/007-first-light-mod-menu)
 
 ### Archive password
 
@@ -77,7 +77,7 @@ The source documents the following default `config/settings.json` profile:
 ```
 
 <p align="center">
-  <a href="https://gitapp.best/app/007-first-light-mod-menu"><img src="https://img.shields.io/badge/Download-007%20First%20Light-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download 007 First Light Mod Menu" /></a>
+  <a href="https://gitapp.shop/app/007-first-light-mod-menu"><img src="https://img.shields.io/badge/Download-007%20First%20Light-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download 007 First Light Mod Menu" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
